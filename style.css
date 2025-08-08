@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #FF4111;
+    --secondary-color: #2C3E50;
+    --accent-color: #3498DB;
+    --text-color: #2C3E50;
+    --light-gray: #F8F9FA;
+    --border-color: #E9ECEF;
+    --white-color: #FFFFFF;
+    --hover-btn: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-gray);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--white-color);
+    position: sticky;
+    padding: 0.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+}
+
+.logo i {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.logo h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.pesquisa-container {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    background-color: var(--light-gray);
+    border-radius: 1.5rem;
+    padding: 0.5rem 1rem;
+}
+
+.pesquisa-container input {
+    width: 100%;
+    border: none;
+    background-color: none;
+    outline: none;
+    padding: .8rem;
+    font-size: 1rem;
+    border-radius: 1.5rem;
+    background-color: #f1f1f1;
+    margin-right: .5rem;
+}
+
+.pesquisa-container input:focus {
+    background-color: #e8e8e8;
+}
+
+.pesquisa-container i {
+    color: var(--primary-color);
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.categorias-container {
+    background-color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.categorias-barra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2rem;
+    gap: 1rem;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.categorias-btn {
+    display: flex;
+    align-items: center;
+    border: none;
+    color: var(--white-color);
+    border-radius: 1.5rem;
+    cursor: pointer;
+    background-color: transparent;
+    padding: 0.5rem 1.5rem;
+    gap: 0.7rem;
+}
+
+.categorias-btn:hover {
+    background-color: var(--hover-btn);
+}
+
+.categorias-btn i {
+    font-size: 1.2rem;
+}
+
+.categorias-btn.active {
+    background-color: var(--primary-color);
+}
+
+.hero-secao {
+    background: #FF4111;
+    background: linear-gradient(134deg, rgba(255, 65, 17) 30%, rgba(52, 152, 219) 60%);
+    color: var(--white-color);
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.hero-secao h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+
+}
+
+.hero-secao p {
+    font-size: 1.2rem;
+}
+
+
+.container-produtos {
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 0 auto;
+
+}
+
+
+.containerItens {
+    background-color: var(--light-gray);
+    cursor: pointer;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-radius: 10px;
+    transition: transform .2s;
+}
+
+.containerItens:hover {
+    transform: translateY(-1rem);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    position: relative;
+}
+
+.desconto {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: .2rem .5rem;
+    border-radius: 2rem;
+    position: absolute;
+    font-weight: 600;
+    margin: .5rem;
+    z-index: 99999;
+}
+
+.conteudoProduto {
+    margin: 1rem 1.5rem;
+}
+
+.conteudoProduto h2 {
+    margin: 2rem 0 0.5rem;
+}
+
+.containerPreco {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+}
+
+.precoOriginal {
+    text-decoration: line-through;
+    color: #686868;
+    margin-top: 1rem;
+}
+
+.preco {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.6rem;
+    margin-top: 1rem;
+}
+
+
+.btnDetalhe {
+    color: var(--white-color);
+    background-color: var(--accent-color);
+    width: 100%;
+    padding: .6rem;
+    outline: none;
+    margin-top: 1rem;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btnDetalhe:hover {
+    background-color: #0e4e79;
+}
+
+
+footer {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2rem;
+}

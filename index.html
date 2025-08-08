@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>TechStore</title>
+</head>
+
+<body>
+    <!-- CABEÇALÇHO -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+            <h1>TechStore</h1>
+        </div>
+        <div class="pesquisa-container">
+            <input id="valorBuscado" placeholder="Buscar produtos...">
+            <i id="buscarProduto" class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <!-- NAVEGAÇÃO -->
+    <div class="categorias-container">
+        <nav class="categorias-barra">
+            <button class="categorias-btn active" data-categoria="all">
+                <i class="fa-solid fa-border-all"></i>
+                todos
+            </button>
+            <button class="categorias-btn " data-categoria="smartphones">
+                <i class="fa-solid fa-mobile"></i>
+                smartphones
+            </button>
+            <button class="categorias-btn " data-categoria="laptops">
+                <i class="fa-solid fa-laptop"></i>
+                notebooks
+            </button>
+            <button class="categorias-btn " data-categoria="headphones">
+                <i class="fa-solid fa-headphones"></i>
+                fones
+            </button>
+            <button class="categorias-btn " data-categoria="accessories">
+                <i class="fa-solid fa-keyboard"></i>
+                acessorios
+            </button>
+            <button class="categorias-btn " data-categoria="smartwatch">
+                <i class="fa-solid fa-clock"></i>
+                smartwatches
+            </button>
+
+        </nav>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero-secao">
+        <h2>Black Friday antecipada!</h2>
+        <p>Até 50% de desconto em produtos selecionados</p>
+    </section>
+
+    <!-- ITENS -->
+    <main class="container-produtos" id="mainItens"></main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>2026 -TechStore. Todos os direitos reservados</p>
+    </footer>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
